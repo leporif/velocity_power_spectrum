@@ -1,5 +1,6 @@
 # velocity_power_spectrum
-This repository provides a Python implementation of a model for the nonlinear velocity divergence power spectrum as a function of cosmological parameters.
+This repository provides a Python implementation of a model for the nonlinear velocity divergence power spectrum as a function of cosmological parameters. The model is described in [arXiv:2608.16489](https://arxiv.org/abs/2608.16489).
+If you use this code, please cite [arXiv:2608.16489](https://arxiv.org/abs/2608.16489).
 
 The model predicts the nonlinear velocity divergence power spectrum as a function of:
 
